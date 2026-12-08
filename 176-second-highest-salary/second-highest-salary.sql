@@ -1,1 +1,3 @@
-select(select DISTINCT salary from Employee ORDER By salary DESC LIMIT 1 OFFSET 1) AS SecondHighestSalary;
+select(
+    select DISTINCT salary from Employee ORDER by salary DESC LIMIT 1 OFFSET 1
+) AS SecondHighestSalary;
