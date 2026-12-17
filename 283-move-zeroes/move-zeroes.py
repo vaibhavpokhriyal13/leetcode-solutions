@@ -5,9 +5,7 @@ class Solution:
         """
         pos=0
         for i in range(len(nums)):
-            if(nums[i]==0):
-                continue
-            else:
+            if(nums[i]!=0):
                 nums[i],nums[pos]=nums[pos],nums[i]
                 pos+=1
         
